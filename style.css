@@ -1,0 +1,60 @@
+ .footer{
+    margin-top: 60px;
+    background: rgba(0, 128, 128, 0.95);
+    color: white;
+    border-radius: 25px 25px 0 0;
+    overflow: hidden;
+    box-shadow: 0px -5px 20px rgba(0,0,0,0.3);}
+    .footer_work{
+        display: flex;
+    justify-content: space-between;
+    padding: 40px;}
+    .footer_cont{
+        width: 250px;}
+        .footer_cont h2{
+            color: lightblue;
+            margin-bottom: 18px;
+            font-size: 24px;}
+            .footer_cont h3{
+            color: lightblue;
+            margin-bottom: 18px;
+            font-size: 24px;}
+            .footer_cont p{
+                font-size: 16px;
+            line-height: 1.8;
+            color: #f1f1f1;}
+            .footer_cont li{
+                font-size: 16px;
+            line-height: 1.8;
+            color: #f1f1f1;}
+            .footer_cont ul{
+                list-style: none;
+                padding: 0;}
+            .footer_cont ul li{
+            margin-bottom: 10px;}
+        .footer_cont ul li :hover{color: lightblue;}
+        .footer_cont a{
+        color: white;
+         text-decoration: none;}
+         .footer_cont a:hover{
+            color: lightblue;}
+            .socialmedia_icons{
+                margin-top: 20px;
+                display: flex;
+                gap: 12px;
+                flex-wrap: wrap;}
+                .socialmedia_icons a{
+                    padding: 10px 16px;
+                    background-color: rgba(255,255,255,0.15);
+                    border-radius: 30px;
+                    font-size: 14px;}
+                    .socialmedia_icons a:hover{
+                        background-color: lightblue;
+                        color: darkblue;}
+                        .footer_last{
+                            text-align: center;
+                         padding: 18px;
+                        background-color: rgba(0,0,0,0.2);
+                        font-size: 15px;
+                        letter-spacing: 2px;}
+ 
